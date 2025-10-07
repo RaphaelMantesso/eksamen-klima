@@ -6,6 +6,9 @@ import { beregnCO2Utslipp } from '@/lib/klimakalkulator-beregning'
 import { norskGjennomsnitt } from '@/lib/klimakalkulator-data'
 import TransportForm from '@/components/klimakalkulator/TransportForm'
 import MatForm from '@/components/klimakalkulator/MatForm'
+import BoligForm from '@/components/klimakalkulator/BoligForm'
+import ForbrukForm from '@/components/klimakalkulator/ForbrukForm'
+import ResultaterView from '@/components/klimakalkulator/ResultaterView'
 
 type Section = 'transport' | 'mat' | 'bolig' | 'forbruk' | 'resultater'
 
@@ -104,25 +107,13 @@ export default function KlimakalkulatorPage() {
             <MatForm data={data.mat} onChange={updateMat} />
           )}
           {activeSection === 'bolig' && (
-            <div className="text-center py-12">
-              <div className="text-6xl mb-4">🏠</div>
-              <h3 className="text-xl font-semibold mb-2">Bolig-seksjonen</h3>
-              <p className="text-gray-600">Kommer i neste commit...</p>
-            </div>
+            <BoligForm data={data.bolig} onChange={updateBolig} />
           )}
           {activeSection === 'forbruk' && (
-            <div className="text-center py-12">
-              <div className="text-6xl mb-4">🛍️</div>
-              <h3 className="text-xl font-semibold mb-2">Forbruk-seksjonen</h3>
-              <p className="text-gray-600">Kommer i neste commit...</p>
-            </div>
+            <ForbrukForm data={data.forbruk} onChange={updateForbruk} />
           )}
           {activeSection === 'resultater' && (
-            <div className="text-center py-12">
-              <div className="text-6xl mb-4">📊</div>
-              <h3 className="text-xl font-semibold mb-2">Resultater</h3>
-              <p className="text-gray-600">Kommer i neste commit...</p>
-            </div>
+            <ResultaterView beregning={beregning} onReset={resetData} />
           )}
         </div>
 

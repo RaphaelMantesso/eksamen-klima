@@ -65,10 +65,10 @@ export default function MatForm({ data, onChange }: MatFormProps) {
             className="mr-3 text-green-600 focus:ring-green-500"
           />
           <div>
-            <span className="text-sm font-medium text-gray-700">
+            <span className="text-sm font-medium text-gray-800">
               Jeg kjøper hovedsakelig lokalprodusert mat
             </span>
-            <p className="text-xs text-green-600 mt-1">
+            <p className="text-xs text-green-700 mt-1">
               ✓ Lokal mat reduserer transportutslipp
             </p>
           </div>

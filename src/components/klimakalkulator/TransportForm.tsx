@@ -74,7 +74,7 @@ export default function TransportForm({ data, onChange }: TransportFormProps) {
                 onChange={(e) => onChange({ bilType: e.target.value as any })}
                 className="mr-2 text-blue-600"
               />
-              <span className="text-sm">{option.label}</span>
+              <span className="text-sm font-medium text-gray-800">{option.label}</span>
             </label>
           ))}
         </div>
