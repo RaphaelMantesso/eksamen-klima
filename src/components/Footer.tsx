@@ -1,12 +1,12 @@
 export default function Footer() {
   return (
     <footer className="bg-gray-800 text-white mt-auto">
-      <div className="max-w-6xl mx-auto px-4 py-8">
-        <div className="grid md:grid-cols-3 gap-8">
-          <div>
-            <h3 className="text-lg font-semibold mb-4">Klimakampen</h3>
-            <p className="text-gray-300 text-sm">
-              En nettside dedikert til å hjelpe deg med å redusere ditt klimaavtrykk 
+      <div className="max-w-6xl mx-auto px-4 py-6 sm:py-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+          <div className="sm:col-span-2 lg:col-span-1">
+            <h3 className="text-lg font-semibold mb-3 sm:mb-4">🌍 Klimakampen</h3>
+            <p className="text-gray-300 text-sm leading-relaxed">
+              En nettside dedikert til å hjelpe deg med å redusere ditt klimaavtrykk
               gjennom enkle tiltak i hverdagen.
             </p>
           </div>

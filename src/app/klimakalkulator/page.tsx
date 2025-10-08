@@ -38,12 +38,12 @@ export default function KlimakalkulatorPage() {
   const beregning = beregnCO2Utslipp(data)
 
   return (
-    <div className="p-8">
+    <div className="p-4 sm:p-6 lg:p-8">
       <div className="max-w-4xl mx-auto">
-        <h1 className="text-3xl font-bold text-center mb-4 text-blue-700">
-          Klimakalkulator
+        <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-center mb-4 text-blue-700">
+          🧮 Klimakalkulator
         </h1>
-        <p className="text-lg text-center text-gray-600 mb-8">
+        <p className="text-base sm:text-lg text-center text-gray-600 mb-6 sm:mb-8 px-4">
           Beregn ditt klimaavtrykk og sammenlign med gjennomsnittet
         </p>
 
@@ -66,12 +66,12 @@ export default function KlimakalkulatorPage() {
         </div>
 
         {/* Section navigation */}
-        <div className="flex flex-wrap justify-center gap-2 mb-8">
+        <div className="flex flex-wrap justify-center gap-2 mb-6 sm:mb-8">
           {sections.map((section) => (
             <button
               key={section.key}
               onClick={() => setActiveSection(section.key)}
-              className={`px-4 py-2 rounded-lg font-medium transition-colors flex items-center gap-2 ${
+              className={`px-3 sm:px-4 py-2 rounded-lg font-medium transition-colors flex items-center gap-1 sm:gap-2 text-sm sm:text-base ${
                 activeSection === section.key
                   ? 'bg-blue-600 text-white'
                   : 'bg-gray-200 text-gray-700 hover:bg-gray-300'
