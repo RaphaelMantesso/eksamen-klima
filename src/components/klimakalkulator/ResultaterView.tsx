@@ -25,7 +25,7 @@ export default function ResultaterView({ beregning, onReset }: ResultaterViewPro
         <div className="text-3xl mr-4">📊</div>
         <div>
           <h3 className="text-xl font-semibold text-gray-900">Dine resultater</h3>
-          <p className="text-gray-600">Sammenligning med norsk gjennomsnitt</p>
+          <p className="text-gray-900">Sammenligning med norsk gjennomsnitt</p>
         </div>
       </div>
 
@@ -34,14 +34,14 @@ export default function ResultaterView({ beregning, onReset }: ResultaterViewPro
         totalProsent <= 100 ? 'bg-green-50 border-green-200' : 'bg-red-50 border-red-200'
       }`}>
         <div className="text-center">
-          <div className="text-4xl font-bold mb-2" style={{ color: kategori.farge.replace('text-', '') }}>
+          <div className="text-4xl font-bold mb-2 text-gray-900">
             {(beregning.total / 1000).toFixed(1)} tonn CO₂
           </div>
-          <div className="text-lg text-gray-700 mb-2">per år</div>
+          <div className="text-lg text-gray-900 mb-2">per år</div>
           <div className={`text-lg font-semibold ${kategori.farge}`}>
             {kategori.tekst}
           </div>
-          <div className="text-sm text-gray-600 mt-2">
+          <div className="text-sm text-gray-900 mt-2">
             {totalProsent}% av norsk gjennomsnitt ({(norskGjennomsnitt.total / 1000).toFixed(1)} tonn)
           </div>
         </div>
@@ -128,7 +128,10 @@ export default function ResultaterView({ beregning, onReset }: ResultaterViewPro
       {/* Handlingsknapper */}
       <div className="flex flex-col sm:flex-row gap-4">
         <button
-          onClick={onReset}
+          onClick={() => {
+            console.log('Reset button clicked')
+            onReset()
+          }}
           className="flex-1 px-6 py-3 bg-gray-200 text-gray-800 rounded-lg hover:bg-gray-300 transition-colors font-medium"
         >
           🔄 Start på nytt

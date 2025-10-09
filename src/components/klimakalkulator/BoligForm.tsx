@@ -55,7 +55,7 @@ export default function BoligForm({ data, onChange }: BoligFormProps) {
             step="10"
             value={data.boligStorrelse}
             onChange={(e) => onChange({ boligStorrelse: Number(e.target.value) })}
-            className="w-24 px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="w-24 px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 text-gray-900 bg-white"
           />
           <span className="text-sm text-gray-700">kvadratmeter</span>
         </div>

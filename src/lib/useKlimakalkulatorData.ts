@@ -64,8 +64,14 @@ export function useKlimakalkulatorData() {
   }
 
   const resetData = () => {
-    setData(defaultData)
-    localStorage.removeItem(STORAGE_KEY)
+    console.log('Resetting data to default values')
+    try {
+      localStorage.removeItem(STORAGE_KEY)
+      setData({ ...defaultData })
+      console.log('Data reset successfully')
+    } catch (error) {
+      console.error('Error resetting data:', error)
+    }
   }
 
   return {

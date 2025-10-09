@@ -18,14 +18,28 @@ const impactColors = {
   lav: 'bg-gray-100 text-gray-800'
 }
 
+const categoryEmojis = {
+  transport: '🚲',
+  mat: '🥗',
+  energi: '💡',
+  forbruk: '♻️'
+}
+
+const categoryGradients = {
+  transport: 'from-blue-400 to-blue-600',
+  mat: 'from-green-400 to-green-600',
+  energi: 'from-yellow-400 to-orange-500',
+  forbruk: 'from-purple-400 to-purple-600'
+}
+
 export default function KlimatiltakCard({ klimatiltak }: KlimatiltakCardProps) {
   return (
     <div className="bg-white rounded-lg shadow-md border hover:shadow-lg transition-shadow duration-300">
-      {/* Image placeholder */}
-      <div className="h-48 bg-gradient-to-br from-green-400 to-green-600 rounded-t-lg flex items-center justify-center">
+      {/* Image with category-specific emoji and gradient */}
+      <div className={`h-48 bg-gradient-to-br ${categoryGradients[klimatiltak.category]} rounded-t-lg flex items-center justify-center`}>
         <div className="text-white text-center p-4">
-          <div className="text-4xl mb-2">🌱</div>
-          <div className="text-sm opacity-90">Bilde kommer</div>
+          <div className="text-6xl mb-2">{categoryEmojis[klimatiltak.category]}</div>
+          <div className="text-sm opacity-90 font-medium">{klimatiltak.category}</div>
         </div>
       </div>
       
@@ -46,7 +60,7 @@ export default function KlimatiltakCard({ klimatiltak }: KlimatiltakCardProps) {
         </h3>
         
         {/* Description */}
-        <p className="text-gray-600 mb-4 line-clamp-3">
+        <p className="text-gray-800 mb-4 line-clamp-3">
           {klimatiltak.description}
         </p>
         

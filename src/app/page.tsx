@@ -7,7 +7,7 @@ export default function Home() {
         <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-center mb-4 text-green-700">
           🌍 Velkommen til Klimakampen
         </h1>
-        <p className="text-lg sm:text-xl text-center text-gray-600 mb-8 sm:mb-12 max-w-3xl mx-auto">
+        <p className="text-lg sm:text-xl text-center text-white mb-8 sm:mb-12 max-w-3xl mx-auto font-medium">
           Din guide til et mer bærekraftig liv - lær, sammenlign og handle
         </p>
 
@@ -18,7 +18,7 @@ export default function Home() {
               <h2 className="text-xl sm:text-2xl font-semibold mb-3 text-green-600 group-hover:text-green-700">
                 Klimatiltak
               </h2>
-              <p className="text-gray-600 text-sm sm:text-base">
+              <p className="text-gray-800 text-sm sm:text-base">
                 Oppdag 10 enkle tiltak du kan ta i hverdagen for å redusere ditt klimaavtrykk
               </p>
               <div className="mt-4 text-green-600 font-medium group-hover:text-green-700 text-sm">
@@ -33,7 +33,7 @@ export default function Home() {
               <h2 className="text-xl sm:text-2xl font-semibold mb-3 text-red-600 group-hover:text-red-700">
                 Klima-verstinger
               </h2>
-              <p className="text-gray-600 text-sm sm:text-base">
+              <p className="text-gray-800 text-sm sm:text-base">
                 Se hvilke land som slipper ut mest CO₂ per person i verden
               </p>
               <div className="mt-4 text-red-600 font-medium group-hover:text-red-700 text-sm">
@@ -48,7 +48,7 @@ export default function Home() {
               <h2 className="text-xl sm:text-2xl font-semibold mb-3 text-blue-600 group-hover:text-blue-700">
                 Klimakalkulator
               </h2>
-              <p className="text-gray-600 text-sm sm:text-base">
+              <p className="text-gray-800 text-sm sm:text-base">
                 Beregn ditt eget klimaavtrykk og sammenlign med gjennomsnittet
               </p>
               <div className="mt-4 text-blue-600 font-medium group-hover:text-blue-700 text-sm">

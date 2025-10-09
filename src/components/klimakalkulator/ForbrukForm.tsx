@@ -28,7 +28,7 @@ export default function ForbrukForm({ data, onChange }: ForbrukFormProps) {
             max="20"
             value={data.nyeKlaer}
             onChange={(e) => onChange({ nyeKlaer: Number(e.target.value) })}
-            className="w-24 px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500"
+            className="w-24 px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-purple-500 text-gray-900 bg-white"
           />
           <span className="text-sm text-gray-700">plagg per måned</span>
         </div>
@@ -49,7 +49,7 @@ export default function ForbrukForm({ data, onChange }: ForbrukFormProps) {
             max="10"
             value={data.elektronikk}
             onChange={(e) => onChange({ elektronikk: Number(e.target.value) })}
-            className="w-24 px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="w-24 px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 text-gray-900 bg-white"
           />
           <span className="text-sm text-gray-700">produkter per år</span>
         </div>

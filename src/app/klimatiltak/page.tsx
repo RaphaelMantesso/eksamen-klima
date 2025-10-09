@@ -27,7 +27,7 @@ export default function KlimatiltakPage() {
         <h1 className="text-3xl font-bold text-center mb-8 text-green-700">
           Klimatiltak du kan ta i hverdagen
         </h1>
-        <p className="text-lg text-center text-gray-600 mb-12">
+        <p className="text-lg text-center text-white mb-12 font-medium">
           Her finner du 10 enkle tiltak som kan gjøre en stor forskjell for miljøet
         </p>
 

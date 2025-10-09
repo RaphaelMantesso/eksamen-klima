@@ -28,7 +28,7 @@ export default function MatForm({ data, onChange }: MatFormProps) {
             max="21"
             value={data.kjottMaltider}
             onChange={(e) => onChange({ kjottMaltider: Number(e.target.value) })}
-            className="w-24 px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-500"
+            className="w-24 px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-red-500 text-gray-900 bg-white"
           />
           <span className="text-sm text-gray-600">måltider per uke</span>
         </div>
@@ -49,7 +49,7 @@ export default function MatForm({ data, onChange }: MatFormProps) {
             max="21"
             value={data.fiskMaltider}
             onChange={(e) => onChange({ fiskMaltider: Number(e.target.value) })}
-            className="w-24 px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500"
+            className="w-24 px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 text-gray-900 bg-white"
           />
           <span className="text-sm text-gray-600">måltider per uke</span>
         </div>

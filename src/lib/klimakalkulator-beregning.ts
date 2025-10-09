@@ -97,14 +97,14 @@ export function beregnProsentAvGjennomsnitt(utslipp: number, gjennomsnitt: numbe
 
 export function getKategoriTekst(prosent: number): { tekst: string; farge: string } {
   if (prosent <= 70) {
-    return { tekst: 'Meget bra!', farge: 'text-green-600' }
+    return { tekst: 'Meget bra!', farge: 'text-green-700' }
   } else if (prosent <= 100) {
-    return { tekst: 'Under gjennomsnittet', farge: 'text-green-500' }
+    return { tekst: 'Under gjennomsnittet', farge: 'text-green-700' }
   } else if (prosent <= 130) {
-    return { tekst: 'Rundt gjennomsnittet', farge: 'text-yellow-600' }
+    return { tekst: 'Rundt gjennomsnittet', farge: 'text-yellow-700' }
   } else if (prosent <= 170) {
-    return { tekst: 'Over gjennomsnittet', farge: 'text-orange-600' }
+    return { tekst: 'Over gjennomsnittet', farge: 'text-orange-700' }
   } else {
-    return { tekst: 'Betydelig over gjennomsnittet', farge: 'text-red-600' }
+    return { tekst: 'Betydelig over gjennomsnittet', farge: 'text-red-700' }
   }
 }

@@ -32,3 +32,25 @@ body {
     overflow: hidden;
   }
 }
+
+/* Melhorar contraste dos inputs */
+input[type="number"],
+input[type="text"],
+input[type="range"] {
+  color: #1f2937 !important;
+  background-color: #ffffff !important;
+}
+
+input[type="number"]::placeholder,
+input[type="text"]::placeholder {
+  color: #6b7280 !important;
+}
+
+/* Melhorar contraste dos radio buttons e checkboxes */
+input[type="radio"]:checked,
+input[type="checkbox"]:checked {
+  background-color: currentColor !important;
+}
+
+/* CSS específico apenas para páginas de klimatiltak detalhes */
+/* Não aplicar globalmente para não quebrar outras páginas */

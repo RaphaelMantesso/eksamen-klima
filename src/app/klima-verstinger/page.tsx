@@ -16,7 +16,7 @@ export default function KlimaVerstingerPage() {
         <h1 className="text-3xl font-bold text-center mb-8 text-red-700">
           Klima-verstinger
         </h1>
-        <p className="text-lg text-center text-gray-600 mb-8">
+        <p className="text-lg text-center text-white mb-8 font-medium">
           De 20 landene som slipper ut mest CO₂ per person
         </p>
 
@@ -79,7 +79,7 @@ export default function KlimaVerstingerPage() {
           <h3 className="text-xl font-semibold mb-4 text-gray-900">
             Hvorfor er dette viktig?
           </h3>
-          <div className="grid md:grid-cols-2 gap-6 text-sm text-gray-700">
+          <div className="grid md:grid-cols-2 gap-6 text-sm text-gray-900">
             <div>
               <h4 className="font-semibold mb-2">Per capita vs. totale utslipp</h4>
               <p>

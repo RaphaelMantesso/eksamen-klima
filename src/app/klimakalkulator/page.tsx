@@ -29,7 +29,7 @@ export default function KlimakalkulatorPage() {
       <div className="p-8">
         <div className="max-w-4xl mx-auto text-center">
           <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-blue-600 mx-auto"></div>
-          <p className="mt-4 text-gray-600">Laster klimakalkulator...</p>
+          <p className="mt-4 text-white">Laster klimakalkulator...</p>
         </div>
       </div>
     )
@@ -43,15 +43,15 @@ export default function KlimakalkulatorPage() {
         <h1 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-center mb-4 text-blue-700">
           🧮 Klimakalkulator
         </h1>
-        <p className="text-base sm:text-lg text-center text-gray-600 mb-6 sm:mb-8 px-4">
+        <p className="text-base sm:text-lg text-center text-white mb-6 sm:mb-8 px-4 font-medium">
           Beregn ditt klimaavtrykk og sammenlign med gjennomsnittet
         </p>
 
         {/* Progress bar */}
         <div className="mb-8">
           <div className="flex justify-between items-center mb-2">
-            <span className="text-sm text-gray-600">Fremgang</span>
-            <span className="text-sm text-gray-600">
+            <span className="text-sm text-white">Fremgang</span>
+            <span className="text-sm text-white">
               {Math.round(((sections.findIndex(s => s.key === activeSection) + 1) / sections.length) * 100)}%
             </span>
           </div>
@@ -113,7 +113,13 @@ export default function KlimakalkulatorPage() {
             <ForbrukForm data={data.forbruk} onChange={updateForbruk} />
           )}
           {activeSection === 'resultater' && (
-            <ResultaterView beregning={beregning} onReset={resetData} />
+            <ResultaterView
+              beregning={beregning}
+              onReset={() => {
+                resetData()
+                setActiveSection('transport')
+              }}
+            />
           )}
         </div>
 
